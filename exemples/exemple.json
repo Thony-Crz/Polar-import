@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "defauts": { "heure": "18:00", "sport": "course" },
+  "seances": [
+    {
+      "date": "2027-01-06", "heure": "18:30", "sport": "course",
+      "nom": "S1 mer - 8 x 1 min vite / 1 min trot",
+      "note": "texte libre",
+      "phases": [
+        { "duree": "20:00", "zones": [1, 2] },
+        { "repeter": 8, "phases": [
+            { "duree": "01:00", "zones": [4, 5], "nom": "Vite" },
+            { "duree": "01:00", "nom": "Trot" } ] },
+        { "duree": "10:00", "zones": [1, 2] }
+      ]
+    },
+    { "date": "2027-01-09", "heure": "09:00", "sport": "trail",
+      "nom": "S1 sam - 1h EF", "duree": "01:00:00" },
+    { "date": "2027-01-10", "sport": "cross",
+      "nom": "CROSS n°1", "note": "échauf 25 min, retour 20 min" }
+  ]
+}

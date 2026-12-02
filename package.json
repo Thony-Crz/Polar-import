@@ -1,0 +1,13 @@
+{
+  "name": "polar-import",
+  "version": "0.1.0",
+  "description": "Importe des séances d'entraînement depuis un fichier JSON vers Polar Flow.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "defauts": { "heure": "07:00", "sport": "course" },
+  "seances": [
+    {
+      "date": "2027-12-30",
+      "heure": "07:00",
+      "nom": "ESSAI polar-import 1 - 3 x 1000 m / r 2'",
+      "note": "Essai réel : séance à phases, distance et zones d'allure. À supprimer.",
+      "phases": [
+        { "duree": "15:00", "zones": [1, 2] },
+        { "repeter": 3, "phases": [
+            { "distance_m": 1000, "zones": 4, "type_zones": "allure", "nom": "1000 m allure 10 km" },
+            { "duree": "02:00", "nom": "Récup trot" } ] },
+        { "duree": "10:00", "zones": [1, 2] }
+      ]
+    },
+    {
+      "date": "2027-12-30",
+      "heure": "08:00",
+      "sport": "trail",
+      "nom": "ESSAI polar-import 2 - 45 min EF & D+ 300 m",
+      "note": "Essai réel : objectif simple en durée. À supprimer.",
+      "duree": "00:45:00"
+    },
+    {
+      "date": "2027-12-30",
+      "heure": "09:00",
+      "sport": "cross",
+      "nom": "ESSAI polar-import 3 - CROSS n°1 (libre)",
+      "note": "Essai réel : séance libre. À supprimer."
+    }
+  ]
+}
